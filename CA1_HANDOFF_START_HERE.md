@@ -1,6 +1,6 @@
 # CA1 final handoff — start here
 
-This is a working submission package, not a final approval-cleared submission. It contains the editable report, PDF report draft, editable 10-slide deck, PDF slide export, speaker/viva notes, reproducible analysis scripts, experiment outputs, full-candidate cluster index, dashboard source, and two-reviewer review templates.
+This is a working submission package, not a fully validated final submission. Instructor permission to use NEISS has been granted per the team's confirmation; independent human review and final report/deck completion remain outstanding.
 
 ## 1. Install the improvement files into your Windows project
 
@@ -29,7 +29,7 @@ python -m pip install -r .\requirements.txt
 streamlit run .\app\streamlit_app_neiss_weighted.py
 ```
 
-The dashboard runs locally and reads the candidate CSV and cluster index from your machine. The Streamlit source was syntax-checked here but could not be launched in this build environment; test it on your laptop before claiming a live demo.
+The dashboard runs locally and reads the candidate CSV and cluster index from your machine. The user has launched it on Windows and confirmed that the full 201,627-candidate view displays. Rehearse all controls and capture a fresh screenshot on the presentation laptop.
 
 ## 3. What the experimental results say
 
@@ -47,16 +47,16 @@ The dashboard runs locally and reads the candidate CSV and cluster index from yo
 - The internal analysis key is provided separately as `fall_project_internal_analysis_key_DO_NOT_SHARE.csv`. Put a copy in `review_materials` named `analysis_key_INTERNAL_DO_NOT_SHARE.csv` only after both reviewers return their work. Never send it to reviewers or GitHub.
 - Merge the independent reviews with `src\merge_blinded_human_reviews.py`, adjudicate all disagreements and only then run `src\calculate_screening_metrics.py`. That script deliberately refuses AI-only or unresolved labels.
 
-## 5. Instructor approval and report metadata
+## 5. Instructor permission and report metadata
 
-- Send `INSTRUCTOR_APPROVAL_REQUEST_DRAFT.md` to the instructor and obtain written approval or direction for the NEISS substitution.
+- Instructor permission to use NEISS in place of the allocated DrivenData source has been granted, per the team's confirmation. State the substitution clearly in the report and retain written/email evidence if the course requires it.
 - Fill every bracketed field in `report\CA1_Report_DRAFT.docx` and the first/last slides: course code/title, section, group, member names, registration/roll numbers, instructor, syllabus unit numbers, individual contributions and signatures. Add/remove member rows to match your group.
 - The report main body (Chapter 1 through References) is 20 pages; total PDF is 28 pages including front matter and appendices. The template's main-body range is 12–20 pages.
 - Refresh the table of contents after editing and export a new PDF. Do not use the supplied draft PDF after making changes to the DOCX.
 
 ## 6. Critical scope and privacy warnings
 
-The allocated DrivenData dataset was not used. This project instead analyses prepared CPSC NEISS 2019–2022 public-use data, age 65+, screened with broad fall-related keywords. The 201,627 rows are keyword candidates, **not verified falls**. NEISS covers consumer-product-associated emergency-department injury visits, not every older-adult fall. Obtain instructor approval before final submission.
+The allocated DrivenData dataset was not used. This project instead analyses prepared CPSC NEISS 2019–2022 public-use data, age 65+, screened with broad fall-related keywords. The 201,627 rows are keyword candidates, **not verified falls**. NEISS is a probability sample of consumer-product-associated emergency-department injury visits, not a census of every older-adult fall. Instructor permission for this source substitution has been granted; the scope limitation still applies.
 
 The prepared candidate CSV retains NEISS `Weight` but omits `Stratum` and `PSU`; therefore current weighted shares are point estimates only, without design-based standard errors or confidence intervals. Do not claim population prevalence.
 
