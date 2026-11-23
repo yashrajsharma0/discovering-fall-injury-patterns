@@ -2,7 +2,7 @@
 
 This pack adds a conservative DX-aware parser, controlled TF–IDF/LSA experiments, holdout stability evaluation, HDBSCAN alternative results, a full 201,627-candidate exploratory clustering run, blinded fall-label review, blinded cluster-coherence review and a NEISS-weight-aware local Explorer.
 
-**The project is not fully validated.** Event-text LSA K=8 is a provisional candidate for human review, not a proved winning model. The rows are broad keyword-screened NEISS candidates, not confirmed falls. Written instructor approval for the source substitution remains necessary.
+Instructor permission for the NEISS source substitution has been granted, per the team's confirmation. Independent human validation remains outstanding.
 
 ## Pack contents
 
@@ -23,7 +23,7 @@ This pack adds a conservative DX-aware parser, controlled TF–IDF/LSA experimen
 
 ## Scope and dataset warning
 
-The allocated DrivenData dataset was unavailable, so the current work uses prepared CPSC NEISS 2019–2022 data, age 65+, broadly screened by fall-related keywords. NEISS covers consumer-product-associated emergency-department injury cases; it is not a census of older-adult falls. The 201,627 rows are keyword candidates, **not confirmed falls**. Obtain written instructor approval for this substitution. Never describe candidate counts or cluster shares as prevalence of all older-adult falls.
+The allocated DrivenData dataset was unavailable, so the current work uses prepared CPSC NEISS 2019–2022 data, age 65+, broadly screened by fall-related keywords. NEISS covers consumer-product-associated emergency-department injury cases; it is not a census of older-adult falls. The 201,627 rows are keyword candidates, **not confirmed falls**. Instructor permission for this substitution has been obtained; describe the approved source change accurately in the report. Never describe candidate counts or cluster shares as prevalence of all older-adult falls.
 
 The prepared candidate CSV includes NEISS `Weight` but omits `Stratum` and `PSU`. This pack reports weighted point estimates only; no design-based SE/95% CI is supplied.
 
@@ -35,7 +35,7 @@ Extract this pack. Copy its `src`, `app`, `docs`, `review_materials`, and `resul
 .\.venv\Scripts\Activate.ps1
 ```
 
-The benchmark scripts use pandas, numpy and scikit-learn, all already listed by the starter project. The Streamlit app source is syntax-checked but could not be launched in the build environment because Streamlit was not installed there; launch locally after installing the existing `requirements.txt`.
+The benchmark scripts use pandas, numpy and scikit-learn, all already listed by the starter project. The user has launched the Streamlit app on Windows and confirmed that the full 201,627-candidate view loads. Rehearse the filters, search and narrative drill-down on the presentation laptop before the live demo.
 
 ## Reproduce the 5k and 10k controlled benchmarks
 
