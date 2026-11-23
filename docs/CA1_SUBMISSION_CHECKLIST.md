@@ -2,7 +2,7 @@
 
 Based on the uploaded `CA1_Submission_Guidelines.docx`:
 
-- [ ] Obtain written instructor approval for the NEISS source substitution before representing it as the project dataset.
+- [x] Instructor permission for the NEISS source substitution has been granted, per team confirmation; retain written/email evidence if available or required by the course.
 - [ ] Copy the three official objectives unchanged from the allocation into the report.
 - [ ] Use the official report template and complete every section; remove all placeholder instructions.
 - [ ] Report the original problem source / problem-statement ID and link, and explain the substitution accurately.
