@@ -9,7 +9,7 @@ The original TF–IDF + K-Means prototype did not establish coherent circumstanc
 
 **Decision:** treat event-text LSA K=8 as the *provisional candidate for human theme-coherence review*, not as a validated winner. K=10 has higher sampled silhouette and smaller largest clusters, but lower holdout repeatability and may fragment themes. HDBSCAN was tested and is not selected because it labelled 57%–84% of the 5k sample as noise at the tested settings. No algorithm has yet been shown to discover clinically or operationally valid themes through independent human evaluation.
 
-The dataset substitution remains a critical scope limitation: the input rows are NEISS 2019–2022, age 65+, keyword-screened candidates, **not confirmed falls and not all older-adult falls**. Obtain written instructor approval before submission.
+The dataset substitution remains a critical scope limitation: the input rows are NEISS 2019–2022, age 65+, keyword-screened candidates, **not confirmed falls and not all older-adult falls**. Instructor permission to use NEISS has been granted, per the team's confirmation.
 
 ## 2. Dataset and screening audit
 
@@ -175,9 +175,9 @@ Spot inspection suggests candidate families such as bed/transfer falls, stair/st
 - Objective 3: silhouette and 5-repeat holdout ARI reported; independent human-rated coherence is outstanding.
 - Baseline: existing keyword-frequency baseline remains the simple comparator; report its exact scope and overlapping-group caveat.
 - Screening accuracy: not available. AI draft labels must not be used as ground truth. Two independent reviewers must label the 160-case stratified sample, disagreements must be adjudicated, and only then may weighted precision/recall be calculated.
-- Dataset approval: written instructor approval for the NEISS substitution remains outstanding.
+- Dataset permission: instructor permission for the NEISS substitution has been granted, per the team's confirmation. Record the approval in the report and retain written evidence if available or required.
 - Source design: recover `Stratum` and `PSU` from source workbooks before calculating design-based standard errors or confidence intervals.
-- Dashboard: a new local Explorer source file is included; it is syntax-checked but Streamlit could not be run in this build environment because the Streamlit package is not installed. Test locally after copying into the user's project.
+- Dashboard: the user launched the local Windows Streamlit Explorer and confirmed that the full 201,627-candidate view loaded. Rehearse the filters, narrative search and drill-down before the presentation.
 - Final report/slides: draft content and an 8–10 slide outline are supplied, but group/course identifiers and the official report template were not available here. Complete them in the instructor's required template.
 
 ## 10. Research basis
