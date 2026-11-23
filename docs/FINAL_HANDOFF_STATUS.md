@@ -1,4 +1,4 @@
-# Final handoff status - 17 November 2026
+# Final handoff status - 23 November 2026
 
 ## Completed in the provided improvement pack
 - Full-frame LSA K=8 exploratory assignments on 201,627 keyword-screened candidates.
@@ -10,15 +10,15 @@
 - Blinded R1/R2 fall-screen review templates and K8 theme-coherence review templates.
 - Guarded screening metrics script that refuses AI-only/unresolved labels.
 - NEISS-weighted local Streamlit Explorer source.
+- Instructor permission to use CPSC NEISS in place of the allocated DrivenData source has been granted, per team confirmation.
+- User launched the Windows Streamlit Explorer and displayed the full 201,627-candidate view.
 - CA-1 report draft, 10-slide deck draft and speaking notes.
 
 ## Cannot be completed honestly by an automated assistant
-1. Written instructor approval for the NEISS source substitution.
-2. Two independent human fall labels on the 160-case blinded review and adjudication of disagreements.
-3. Two independent human theme names and 1-5 coherence ratings for the K8 review examples.
-4. Actual names, registration numbers, roll numbers, course code, section, group number, instructor and signatures.
-5. Local Streamlit launch, laptop-specific live demo screenshot and confirmation of the final Windows run.
-6. Restore NEISS Stratum and PSU in the prepared extract before any design-based confidence interval. The uploaded 2022 dictionary identifies these variables, but they are absent from the prepared candidate CSV; automated import of the large raw workbook timed out in this build environment.
-
+1. Two independent human fall labels on the 160-case blinded review and adjudication of disagreements.
+2. Two independent human theme names and 1–5 coherence ratings for the K=8 review examples.
+3. Actual names, registration numbers, roll numbers, course code, section, group number, instructor and signatures.
+4. Final laptop-specific dashboard rehearsal and a fresh presentation screenshot; the full-candidate view has already been launched locally.
+5. Restore NEISS Stratum and PSU in the prepared extract before any design-based confidence interval. These variables are absent from the prepared candidate CSV.
 ## Submission decision
 The DOCX/PDF report and PPTX are marked DRAFT. Do not upload them to UMS until all placeholders and human/instructor gates are resolved. Course guidance says report PDF is due before 30 November 2026 and the same PDF must be uploaded by every member. Presentation is 8-10 slides / about 8 minutes; implementation is handed to the instructor as ZIP or GitHub.
